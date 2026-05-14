@@ -1,0 +1,50 @@
+h1 {
+    color: green;
+    font-size: 3em;
+    margin-bottom: 0.5em;
+    background-color: aquamarine;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    width: 80%;
+}
+
+h2 {
+    color: green;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+p {
+    color:black;
+    font-size: 1.2em;
+    line-height: 1.6;
+    width: 80%;
+}
+.menubarre {
+    background-color: #d3d9da;
+    border-radius: 30px;
+    width: 30%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1.2em;
+}
+body {
+    align-items: center;
+    background-color: #f5f5f5;
+    padding-left: 200px;
+}
+ul {
+    list-style-type: square;
+    padding: 0;
+    font-size: 1.2em;
+    padding-left: 50px;
+}
+.contactez {
+    background-color: #d3d9da;
+    border-radius: 30px;
+    width: 50%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1.2em;
+    text-align: center;
+}
